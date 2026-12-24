@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abu Fahad Biddut — Full-Stack Developer &amp; IoT Enthusiast</title>
+  <meta name="description" content="Portfolio of Abu Fahad Biddut, a Computer Science & Engineering student at Daffodil International University. Full-Stack Developer & IoT Enthusiast focused on real-world software, database design, and system analysis." />
+  <meta property="og:title" content="Abu Fahad Biddut — Full-Stack Developer & IoT Enthusiast" />
+  <meta property="og:description" content="Real-world software, database design, system analysis, AI integrations, and ESP32 IoT systems." />
+  <meta property="og:image" content="assets/video-poster.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background -->
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-mark">AB</span>
+        <span class="brand-text">Abu Fahad <em>Biddut</em></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="https://github.com/biddut-dev" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost desktop-only">GitHub ↗</a>
+        <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            CSE Student @ DIU &nbsp;•&nbsp; Dhaka, Bangladesh
+          </div>
+
+          <h1>
+            Hi, I'm<br />
+            <span class="gradient-text">Abu Fahad Biddut</span>
+          </h1>
+
+          <p class="hero-role">Full-Stack Developer &amp; IoT Enthusiast</p>
+          <p class="hero-bio">
+            Focused on building <strong>real-world software</strong>, solid <strong>database design</strong>, and practical <strong>system analysis</strong> — turning ideas into reliable web, mobile, AI, and ESP32 IoT solutions people can actually use.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+            <a href="https://github.com/biddut-dev" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.35.78 1.05.78 2.12v3.14c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              github.com/biddut-dev
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat"><strong>17+</strong><span>Public Repos</span></div>
+            <div class="stat"><strong>4.92</strong><span>HSC GPA / 5.00</span></div>
+            <div class="stat"><strong>4</strong><span>Tech Events</span></div>
+            <div class="stat"><strong>Full-Stack</strong><span>Web · Mobile · IoT</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <img src="assets/profile.webp" alt="Abu Fahad Biddut portrait" class="portrait-img" />
+            <div class="portrait-badge">
+              <img src="assets/diu-logo.png" alt="Daffodil International University" />
+            </div>
+          </div>
+          <div class="float-chip chip-1">
+            <img src="assets/logos/react.png" alt="" /> React &amp; Next.js
+          </div>
+          <div class="float-chip chip-2">
+            <img src="assets/logos/esp32.png" alt="" /> ESP32 &amp; IoT
+          </div>
+          <div class="float-chip chip-3">
+            <img src="assets/logos/mysql.png" alt="" /> 3NF Databases
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Intro Video -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">About Me</span>
+          <h2>Turning real-world problems into reliable software</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text card reveal">
+            <p>
+              I'm <strong>Abu Fahad Biddut</strong>, a Computer Science and Engineering undergraduate at <strong>Daffodil International University (DIU)</strong> in Dhaka, Bangladesh.
+            </p>
+            <p>
+              I work across the full stack — from responsive <strong>React / Next.js</strong> web apps and <strong>Flutter</strong> mobile apps to structured <strong>MySQL, MongoDB &amp; Supabase</strong> architectures built with 3NF normalization, ACID transactions, triggers, and role-based access control.
+            </p>
+            <p>
+              Outside everyday web engineering, I enjoy integrating <strong>AI APIs</strong> (OpenAI &amp; Anthropic) and building hardware-connected <strong>ESP32 IoT</strong> prototypes. I actively participate in hackathons, data science showcases, and robotics competitions to collaborate, learn fast, and ship better systems.
+            </p>
+
+            <div class="focus-tags">
+              <span>Full-Stack Development</span>
+              <span>Database Design</span>
+              <span>System Analysis</span>
+              <span>AI Integrations</span>
+              <span>ESP32 / IoT</span>
+              <span>Mobile (Flutter)</span>
+            </div>
+          </div>
+
+          <div class="video-card card reveal" id="video-card">
+            <button class="video-poster-btn" id="open-video-btn" aria-label="Watch portfolio introduction video">
+              <img src="assets/video-poster.webp" alt="Abu Fahad Biddut portfolio video preview" />
+              <span class="play-overlay">
+                <span class="play-circle">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>
+                </span>
+                <span class="play-label">Portfolio Intro Video • 2:45</span>
+              </span>
+            </button>
+            <div class="video-meta">
+              <div>
+                <strong>Personal Portfolio Presentation</strong>
+                <span>Projects, skills, academic background &amp; tech events</span>
+              </div>
+              <span class="mono-pill">1080p HD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Technical Skills</span>
+          <h2>Tools &amp; technologies I build with</h2>
+        </div>
+
+        <div class="skills-groups">
+          <div class="skill-group card reveal">
+            <h3><span class="dot"></span>Web &amp; Mobile Stack</h3>
+            <div class="logo-grid">
+              <div class="skill-tile"><img src="assets/logos/typescript.png" alt="TypeScript" /><span>TypeScript</span></div>
+              <div class="skill-tile"><img src="assets/logos/javascript.png" alt="JavaScript" /><span>JavaScript</span></div>
+              <div class="skill-tile"><img src="assets/logos/react.png" alt="React" /><span>React</span></div>
+              <div class="skill-tile"><img src="assets/logos/nextjs.png" alt="Next.js" /><span>Next.js</span></div>
+              <div class="skill-tile"><img src="assets/logos/nodejs.png" alt="Node.js" /><span>Node.js</span></div>
+              <div class="skill-tile"><img src="assets/logos/php.png" alt="PHP" /><span>PHP 8</span></div>
+              <div class="skill-tile"><img src="assets/logos/flutter.png" alt="Flutter" /><span>Flutter</span></div>
+              <div class="skill-tile"><img src="assets/logos/dart.png" alt="Dart" /><span>Dart</span></div>
+            </div>
+          </div>
+
+          <div class="skill-group card reveal">
+            <h3><span class="dot"></span>Database Design &amp; UI</h3>
+            <div class="logo-grid">
+              <div class="skill-tile"><img src="assets/logos/mysql.png" alt="MySQL" /><span>MySQL</span></div>
+              <div class="skill-tile"><img src="assets/logos/mongodb.png" alt="MongoDB" /><span>MongoDB</span></div>
+              <div class="skill-tile"><img src="assets/logos/supabase.png" alt="Supabase" /><span>Supabase</span></div>
+              <div class="skill-tile"><img src="assets/logos/prisma.png" alt="Prisma" /><span>Prisma</span></div>
+              <div class="skill-tile"><img src="assets/logos/tailwindcss.png" alt="Tailwind CSS" /><span>Tailwind CSS</span></div>
+            </div>
+          </div>
+
+          <div class="skill-group card reveal">
+            <h3><span class="dot"></span>AI, APIs &amp; IoT</h3>
+            <div class="logo-grid">
+              <div class="skill-tile"><img src="assets/logos/ai.png" alt="AI Integrations" /><span>AI / LLMs</span></div>
+              <div class="skill-tile"><img src="assets/logos/api.png" alt="REST APIs" /><span>REST APIs</span></div>
+              <div class="skill-tile"><img src="assets/logos/iot.png" alt="IoT Systems" /><span>IoT Systems</span></div>
+              <div class="skill-tile"><img src="assets/logos/esp32.png" alt="ESP32" /><span>ESP32</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="core-concepts reveal">
+          <span>3NF Normalization</span>
+          <span>ACID Transactions</span>
+          <span>SQL Triggers &amp; Stored Procedures</span>
+          <span>System Analysis</span>
+          <span>Role-Based Access Control (RBAC)</span>
+          <span>JWT &amp; NextAuth</span>
+          <span>WebRTC P2P Audio</span>
+          <span>Progressive Web Apps</span>
+          <span>Framer Motion</span>
+          <span>Stripe Payments</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head head-row reveal">
+          <div>
+            <span class="kicker">Portfolio</span>
+            <h2>Featured &amp; notable projects</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+            <button class="filter-btn" data-filter="mobile">Mobile &amp; IoT</button>
+            <button class="filter-btn" data-filter="systems">Database &amp; Systems</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Featured with Real Screenshots -->
+          <article class="project-card card reveal" data-cat="fullstack mobile">
+            <div class="project-media lightbox-trigger" data-src="assets/projects/bd-krishibid.webp" data-caption="BD Krishibid — AI & IoT Smart Farming Platform">
+              <img src="assets/projects/bd-krishibid.webp" alt="BD Krishibid screenshot" loading="lazy" />
+              <span class="media-zoom">View</span>
+            </div>
+            <div class="project-body">
+              <div class="proj-top">
+                <h3>BD Krishibid</h3>
+                <span class="badge">AI • IoT</span>
+              </div>
+              <p>Bangla-first, voice-enabled smart-farming PWA connecting farmers with an AI agronomist, photo crop disease diagnosis, live market data, expert bookings, and an ESP32 irrigation controller.</p>
+              <div class="tech-tags"><span>Next.js</span><span>TypeScript</span><span>Anthropic SDK</span><span>Supabase</span><span>ESP32</span></div>
+              <div class="proj-links">
+                <a href="https://github.com/biddut-dev/agriculture" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card card reveal" data-cat="fullstack">
+            <div class="project-media lightbox-trigger" data-src="assets/projects/essence-noir.webp" data-caption="ESSENCE NOIR — Luxury Fragrance E-Commerce">
+              <img src="assets/projects/essence-noir.webp" alt="ESSENCE NOIR screenshot" loading="lazy" />
+              <span class="media-zoom">View</span>
+            </div>
+            <div class="project-body">
+              <div class="proj-top">
+                <h3>ESSENCE NOIR</h3>
+                <span class="badge">E-Commerce</span>
+              </div>
+              <p>Editorial haute parfumerie e-commerce platform and administrative sanctuary featuring smooth motion design, luxury catalog browsing, and MongoDB Atlas persistence.</p>
+              <div class="tech-tags"><span>Next.js 16</span><span>TypeScript</span><span>Tailwind CSS</span><span>Framer Motion</span><span>MongoDB</span></div>
+              <div class="proj-links">
+                <a href="https://github.com/biddut-dev/ESSENCE-NOIR" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card card reveal" data-cat="fullstack">
+            <div class="project-media lightbox-trigger" data-src="assets/projects/pappu-leather.webp" data-caption="Pappu Leather Craft — Handcrafted Leather E-Commerce">
+              <img src="assets/projects/pappu-leather.webp" alt="Pappu Leather Craft screenshot" loading="lazy" />
+              <span class="media-zoom">View</span>
+            </div>
+            <div class="project-body">
+              <div class="proj-top">
+                <h3>Pappu Leather Craft</h3>
+                <span class="badge">E-Commerce</span>
+              </div>
+              <p>Production e-commerce platform for a handcrafted Bangladeshi leather brand with BDT (৳) pricing, customer &amp; admin portals, bcryptjs hashing, and HTTP-only JWT cookie auth.</p>
+              <div class="tech-tags"><span>Next.js 16</span><span>TypeScript</span><span>MongoDB</span><span>JWT Auth</span><span>Framer Motion</span></div>
+              <div class="proj-links">
+                <a href="https://github.com/biddut-dev/Pappu-Leather-Craft" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card card reveal" data-cat="fullstack">
+            <div class="project-media lightbox-trigger" data-src="assets/projects/nexora-agency.webp" data-caption="Nexora Agency — Full-Stack Agency Platform with AI Chatbot">
+              <img src="assets/projects/nexora-agency.webp" alt="Nexora Agency screenshot" loading="lazy" />
+              <span class="media-zoom">View</span>
+            </div>
+            <div class="project-body">
+              <div class="proj-top">
+                <h3>Nexora Agency</h3>
+                <span class="badge">Web • AI</span>
+              </div>
+              <p>Modern agency platform combining lead generation pipelines, client testimonials, Framer Motion transitions, and an OpenAI-powered assistant with offline fallback.</p>
+              <div class="tech-tags"><span>Next.js 15</span><span>React 19</span><span>TypeScript</span><span>OpenAI API</span><span>MongoDB</span></div>
+              <div class="proj-links">
+                <a href="https://github.com/biddut-dev/NExora-Agency" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card card reveal" data-cat="mobile">
+            <div class="project-media phone-media lightbox-trigger" data-src="assets/projects/bd-law.webp" data-caption="BD Law Assistant — Flutter AI Legal Chat App">
+              <div class="mini-phone">
+                <img src="assets/projects/bd-law.webp" alt="BD Law Assistant mobile screenshot" loading="lazy" />
+              </div>
+              <span class="media-zoom">View</span>
+            </div>
+            <div class="project-body">
+              <div class="proj-top">
+                <h3>BD Law Assistant</h3>
+                <span class="badge">Mobile • AI</span>
+              </div>
+              <p>Cross-platform mobile app helping users explore the Bangladesh Penal Code and legal acts through an AI chat interface and fast law search.</p>
+              <div class="tech-tags"><span>Flutter</span><span>Dart</span><span>AI Chat</span><span>Law Search</span></div>
+              <div class="proj-links">
+                <a href="https://github.com/biddut-dev/bd-law-assistant" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Additional Key Repos -->
+          <article class="project-card card compact-card reveal" data-cat="mobile">
+            <div class="project-body">
+              <div class="proj-top">
+                <h3>Huss</h3>
+                <span class="badge">Android • WebRTC</span>
+              </div>
+              <p>Instant friend-to-friend internet voice calling &amp; messaging Android app with WebRTC P2P audio, Firestore signaling, loudspeaker routing, and opt-in auto-answer.</p>
+              <div class="tech-tags"><span>Flutter</span><span>Dart</span><span>Kotlin</span><span>WebRTC</span><span>Firestore</span></div>
+              <div class="proj-links">
+                <a href="https://github.com/biddut-dev/Huss" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card card compact-card reveal" data-cat="systems">
+            <div class="project-body">
+              <div class="proj-top">
+                <h3>Smart Parking Management</h3>
+                <span class="badge">3NF • ACID</span>
+              </div>
+              <p>PHP 8 &amp; MySQL management system built on a strict 3NF schema (10 normalized tables), PDO ACID transactions, 4 triggers, 4 stored procedures, views, and RBAC.</p>
+              <div class="tech-tags"><span>PHP 8</span><span>MySQL</span><span>InnoDB</span><span>3NF</span><span>Triggers</span></div>
+              <div class="proj-links">
+                <a href="https://github.com/biddut-dev/parking" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card card compact-card reveal" data-cat="fullstack">
+            <div class="project-body">
+              <div class="proj-top">
+                <h3>Confident Publication</h3>
+                <span class="badge">Full-Stack</span>
+              </div>
+              <p>Full-stack IELTS web application (<code>ielts-app</code>) with relational ORM modeling, secure authentication, motion UI, and Stripe payment integration.</p>
+              <div class="tech-tags"><span>Next.js 16</span><span>React 19</span><span>Prisma</span><span>NextAuth</span><span>Stripe</span></div>
+              <div class="proj-links">
+                <a href="https://github.com/biddut-dev/Confident_Publication" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card card compact-card reveal" data-cat="systems">
+            <div class="project-body">
+              <div class="proj-top">
+                <h3>Smart Hospital Management</h3>
+                <span class="badge">PHP • MySQL</span>
+              </div>
+              <p>Hospital operations system covering patients, doctors, departments, appointment scheduling, pharmacy inventory tracking, and user authentication.</p>
+              <div class="tech-tags"><span>PHP</span><span>MySQLi</span><span>CRUD</span><span>Auth</span></div>
+              <div class="proj-links">
+                <a href="https://github.com/biddut-dev/Smart-Hospital-Management" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card card compact-card reveal" data-cat="mobile systems">
+            <div class="project-body">
+              <div class="proj-top">
+                <h3>School Routine App</h3>
+                <span class="badge">Scheduling</span>
+              </div>
+              <p>Structured academic class routine and schedule management project designed for quick daily lookup and organization.</p>
+              <div class="tech-tags"><span>Scheduling</span><span>App Dev</span></div>
+              <div class="proj-links">
+                <a href="https://github.com/biddut-dev/school-routine-app" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card card compact-card reveal" data-cat="systems">
+            <div class="project-body">
+              <div class="proj-top">
+                <h3>Compiler</h3>
+                <span class="badge">CS Core</span>
+              </div>
+              <p>Compiler construction coursework and parser implementation built using Yacc as part of Computer Science fundamentals.</p>
+              <div class="tech-tags"><span>Yacc</span><span>Parsing</span><span>CS</span></div>
+              <div class="proj-links">
+                <a href="https://github.com/biddut-dev/Compiler" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card card compact-card reveal" data-cat="fullstack">
+            <div class="project-body">
+              <div class="proj-top">
+                <h3>Campus Mafia</h3>
+                <span class="badge subtle-badge">Forked</span>
+              </div>
+              <p>Real-time multiplayer social deduction web game modeled after Mafia/Werewolf with a campus twist, WebSockets, and Turborepo monorepo architecture.</p>
+              <div class="tech-tags"><span>TypeScript</span><span>Turborepo</span><span>WebSockets</span></div>
+              <div class="proj-links">
+                <a href="https://github.com/biddut-dev/campus-mafia" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Certificates -->
+    <section class="section section-alt" id="achievements">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Achievements &amp; Events</span>
+          <h2>Competitions, showcases &amp; certificates</h2>
+        </div>
+
+        <div class="certs-grid">
+          <figure class="cert-card card reveal lightbox-trigger" data-src="assets/certs/ai-dev-fest.webp" data-caption="AI Dev Fest 2026 — AI Hackathon (Team Cortex Crew • Oct 7, 2026)">
+            <img src="assets/certs/ai-dev-fest.webp" alt="AI Dev Fest 2026 certificate" loading="lazy" />
+            <figcaption>
+              <strong>AI Dev Fest 2026 — AI Hackathon</strong>
+              <span>Team Cortex Crew • DIU CPC &amp; upay • Oct 7, 2026</span>
+            </figcaption>
+          </figure>
+
+          <figure class="cert-card card reveal lightbox-trigger" data-src="assets/certs/ndss-2026.webp" data-caption="5th National Data Science Summit 2026 — Project Showcase (July 12, 2026)">
+            <img src="assets/certs/ndss-2026.webp" alt="5th National Data Science Summit 2026 certificate" loading="lazy" />
+            <figcaption>
+              <strong>5th National Data Science Summit 2026</strong>
+              <span>Project Showcase Participant • DIU • July 12, 2026</span>
+            </figcaption>
+          </figure>
+
+          <figure class="cert-card card reveal lightbox-trigger" data-src="assets/certs/robofusion.webp" data-caption="WALTON Presents ROBOFUSION 1.0 — UFTB Robotics Club">
+            <img src="assets/certs/robofusion.webp" alt="ROBOFUSION 1.0 certificate" loading="lazy" />
+            <figcaption>
+              <strong>WALTON Presents ROBOFUSION 1.0</strong>
+              <span>UFTB Robotics Club • Participation Certificate</span>
+            </figcaption>
+          </figure>
+
+          <figure class="cert-card card reveal lightbox-trigger" data-src="assets/certs/diu-olympiad.webp" data-caption="DIU Science Olympiad — Fall 2024 (Nov 28, 2024)">
+            <img src="assets/certs/diu-olympiad.webp" alt="DIU Science Olympiad certificate" loading="lazy" />
+            <figcaption>
+              <strong>DIU Science Olympiad — Fall 2024</strong>
+              <span>Faculty of Science &amp; IT • DIU • Nov 28, 2024</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="subsection-label reveal">Event Moments</div>
+        <div class="photos-grid">
+          <figure class="photo-card card reveal lightbox-trigger" data-src="assets/photos/ndss-stage.webp" data-caption="5th National Data Science Summit 2026 — Daffodil Smart City">
+            <img src="assets/photos/ndss-stage.webp" alt="NDSS 2026 backdrop photo" loading="lazy" />
+          </figure>
+          <figure class="photo-card card reveal lightbox-trigger" data-src="assets/photos/ndss-demo.webp" data-caption="Project Showcase Live Demo — NDSS 2026">
+            <img src="assets/photos/ndss-demo.webp" alt="Project demo at NDSS 2026" loading="lazy" />
+          </figure>
+          <figure class="photo-card card reveal lightbox-trigger" data-src="assets/photos/ndss-table.webp" data-caption="IoT Smart Farming Prototype Table — NDSS 2026">
+            <img src="assets/photos/ndss-table.webp" alt="Hardware prototype setup at NDSS 2026" loading="lazy" />
+          </figure>
+          <figure class="photo-card card reveal lightbox-trigger" data-src="assets/photos/robofusion.webp" data-caption="WALTON Presents ROBOFUSION 1.0 — UFTB Team">
+            <img src="assets/photos/robofusion.webp" alt="ROBOFUSION 1.0 team photo" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Academic Background</span>
+          <h2>Education</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="tl-item card reveal">
+            <span class="tl-year">Present</span>
+            <div class="tl-content">
+              <h3>B.Sc. in Computer Science &amp; Engineering</h3>
+              <p class="tl-inst">Daffodil International University (DIU) — Dhaka, Bangladesh</p>
+              <p class="tl-desc">Focusing on software engineering, database design, system analysis, artificial intelligence, and IoT systems — actively applying coursework to real-world projects.</p>
+            </div>
+          </div>
+
+          <div class="tl-item card reveal">
+            <span class="tl-year">2022</span>
+            <div class="tl-content">
+              <div class="tl-row">
+                <h3>Higher Secondary Certificate (HSC — Science)</h3>
+                <span class="gpa-pill">GPA 4.92 / 5.00</span>
+              </div>
+              <p class="tl-inst">Govt. Shahid Smriti College, Mymensingh</p>
+              <p class="tl-desc">Board of Intermediate and Secondary Education, Mymensingh.</p>
+            </div>
+          </div>
+
+          <div class="tl-item card reveal">
+            <span class="tl-year">2020</span>
+            <div class="tl-content">
+              <div class="tl-row">
+                <h3>Secondary School Certificate (SSC — Science)</h3>
+                <span class="gpa-pill">GPA 4.78 / 5.00</span>
+              </div>
+              <p class="tl-inst">Muktagacha College, Mymensingh</p>
+              <p class="tl-desc">Board of Intermediate and Secondary Education, Mymensingh.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-card card reveal">
+          <div class="contact-info">
+            <span class="kicker">Contact</span>
+            <h2>Let's build something impactful together</h2>
+            <p>Open to internships, collaborative software projects, full-stack development, and IoT prototyping opportunities.</p>
+
+            <div class="contact-list">
+              <div class="c-item">
+                <span class="c-label">Email</span>
+                <div class="c-val-row">
+                  <a href="mailto:biddut242-15-511@diu.edu.bd">biddut242-15-511@diu.edu.bd</a>
+                  <button class="copy-btn" id="copy-email" type="button">Copy</button>
+                </div>
+              </div>
+              <div class="c-item">
+                <span class="c-label">GitHub</span>
+                <a href="https://github.com/biddut-dev" target="_blank" rel="noopener noreferrer">github.com/biddut-dev ↗</a>
+              </div>
+              <div class="c-item">
+                <span class="c-label">Location</span>
+                <span>Dhaka, Bangladesh</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <label>
+              Your Name
+              <input type="text" id="cf-name" placeholder="e.g. Jane Doe" required />
+            </label>
+            <label>
+              Your Email
+              <input type="email" id="cf-email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              Message
+              <textarea id="cf-msg" rows="4" placeholder="Tell me about your project or opportunity..." required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary btn-full">Send Message via Email</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Abu Fahad Biddut</strong>
+        <span>Full-Stack Developer &amp; IoT Enthusiast • DIU CSE</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/biddut-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Certificates</a>
+        <a href="#hero">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="modal" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="modal-close" id="lightbox-close" aria-label="Close preview">✕</button>
+    <div class="modal-content">
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-cap"></p>
+    </div>
+  </div>
+
+  <!-- Video Modal -->
+  <div class="modal" id="video-modal" role="dialog" aria-modal="true" aria-label="Portfolio video">
+    <button class="modal-close" id="video-close" aria-label="Close video">✕</button>
+    <div class="modal-content video-modal-box" id="video-modal-body"></div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
