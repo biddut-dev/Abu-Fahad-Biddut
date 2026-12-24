@@ -1,6 +1,4 @@
-// Optional: paste your YouTube embed URL (e.g. "https://www.youtube.com/embed/VIDEO_ID")
-// after uploading Abu_Fahad_Biddut_Portfolio_Video_FINAL.mp4!
-const PORTFOLIO_VIDEO_URL = "";
+const PORTFOLIO_VIDEO_URL = "https://www.youtube.com/embed/jfMZweeVXH8";
 
 const EMAIL = "biddut242-15-511@diu.edu.bd";
 
@@ -92,7 +90,7 @@ const videoBody = document.getElementById("video-modal-body");
 function closeVideo() { videoModal.classList.remove("open"); videoBody.innerHTML = ""; }
 document.getElementById("open-video-btn")?.addEventListener("click", () => {
   if (PORTFOLIO_VIDEO_URL) {
-    videoBody.innerHTML = `<iframe src="${PORTFOLIO_VIDEO_URL}?autoplay=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+    videoBody.innerHTML = `<iframe src="${PORTFOLIO_VIDEO_URL}?autoplay=1&rel=0" title="Abu Fahad Biddut Portfolio Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
   } else {
     videoBody.innerHTML = `
       <h3 style="font-family:var(--font-display);font-size:1.5rem;margin-bottom:10px;">Portfolio Intro Video</h3>
